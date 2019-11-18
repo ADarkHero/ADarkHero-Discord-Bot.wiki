@@ -1,5 +1,8 @@
 # Overview
 ## Installation
-[Installation guide](https://github.com/ADarkHero/ADarkHero-Discord-Bot/wiki/Installation-guide)	
+[Quick setup guide](https://github.com/ADarkHero/ADarkHero-Discord-Bot/wiki/Quick-setup-guide)
 
-[Creating a custom extension](https://github.com/ADarkHero/ADarkHero-Discord-Bot/wiki/Creating-a-custom-extension)	
+[Extended setup guide](https://github.com/ADarkHero/ADarkHero-Discord-Bot/wiki/Extended-setup-guide)
+
+## Creating own stuff
+[Creating a custom extension](https://github.com/ADarkHero/ADarkHero-Discord-Bot/wiki/Creating-a-custom-extension)
